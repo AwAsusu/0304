@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>零度空間 | 系統初始化</title>
+    <!-- Preload Three.js for 3D background -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=Syncopate:wght@400;700&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="loading">
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- CRT Scanline Overlay -->
+    <div class="scanlines"></div>
+
+    <!-- Loading Screen (Only on Home) -->
+    <div class="loader">
+        <div class="loader-text">
+            <span>系</span><span>統</span><span>初</span><span>始</span><span>化</span><span>中</span>
+        </div>
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+        <div class="loader-status">正在載入神經網絡模型...</div>
+    </div>
+
+    <!-- 3D WebGL Canvas Background -->
+    <canvas id="webgl-container"></canvas>
+
+    <!-- Noise Overlay for Texture -->
+    <div class="noise"></div>
+
+    <!-- Global Navigation -->
+    <nav class="elite-nav">
+        <div class="nav-brand">SYS.<span>ARCHITECT</span></div>
+        <div class="nav-menu">
+            <a href="index.html" class="hvr-sweep active" data-text="01. 初始化">01. 初始化</a>
+            <a href="cores.html" class="hvr-sweep" data-text="02. 核心矩陣">02. 核心矩陣</a>
+            <a href="outputs.html" class="hvr-sweep" data-text="03. 封裝協定">03. 封裝協定</a>
+            <a href="interface.html" class="hvr-sweep pulse" data-text="04. 通訊介面">04. 通訊介面</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section Only -->
+        <section id="hero" class="section hero full-height">
+            <div class="container hero-wrapper">
+                <div class="glitch-wrapper">
+                    <h1 class="hero-title glitch" data-text="構築 // 不可能">構築 // 不可能</h1>
+                    <h1 class="hero-title outline slide-up">重塑現實邊界</h1>
+                </div>
+
+                <div class="hero-data">
+                    <div class="data-block fade-in">
+                        <span class="label"># 運行狀態 [STATUS]</span>
+                        <span class="value typing">系統已部署至主網_</span>
+                    </div>
+                    <div class="data-block fade-in delay-1">
+                        <span class="label"># 專精領域 [EXPERTISE]</span>
+                        <span class="value tc-font">全端維度架構 / 沉浸式演算 / 神經網路整合</span>
+                    </div>
+                    <div class="data-block fade-in delay-2">
+                        <span class="label"># 核心任務 [OBJECTIVE]</span>
+                        <span class="value highlight tc-font">拒絕平庸，用代碼建立下個世代的數位帝國。</span>
+                    </div>
+                </div>
+
+                <div class="action-buttons fade-in delay-2 mt-8">
+                    <a href="cores.html" class="cyber-btn tc-font mr-4"><span>[ 載入核心矩陣 ]</span></a>
+                    <a href="interface.html" class="cyber-text-btn tc-font">> 建立高層級通訊連線_</a>
+                </div>
+            </div>
+            <!-- Interactive 3D element overlay -->
+            <div class="hero-interactive" id="hero-model-container"></div>
+        </section>
+    </main>
+
+    <!-- Load Global Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>

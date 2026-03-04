@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>封裝協定 | 歷史代碼封裝 展示</title>
+    <!-- Preload Three.js for 3D background -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=Syncopate:wght@400;700&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- CRT Scanline Overlay -->
+    <div class="scanlines"></div>
+
+    <!-- 3D WebGL Canvas Background -->
+    <canvas id="webgl-container"></canvas>
+
+    <!-- Noise Overlay for Texture -->
+    <div class="noise"></div>
+
+    <!-- Global Navigation -->
+    <nav class="elite-nav">
+        <div class="nav-brand">SYS.<span>ARCHITECT</span></div>
+        <div class="nav-menu">
+            <a href="index.html" class="hvr-sweep" data-text="01. 初始化">01. 初始化</a>
+            <a href="cores.html" class="hvr-sweep" data-text="02. 核心矩陣">02. 核心矩陣</a>
+            <a href="outputs.html" class="hvr-sweep active" data-text="03. 封裝協定">03. 封裝協定</a>
+            <a href="interface.html" class="hvr-sweep pulse" data-text="04. 通訊介面">04. 通訊介面</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="work" class="section parallax-zone page-top-padding">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2 class="cyber-title massive tc-font">歷史代碼<br>封裝</h2>
+                    <p class="section-desc tc-font">過去解析度極高的成功案例記錄。由無數個無眠的黑夜與完美的 Git Commit 組裝而成的數位奇蹟。</p>
+                </div>
+
+                <div class="project-showcase">
+
+                    <!-- Project Alpha -->
+                    <div class="project-row">
+                        <div class="project-info">
+                            <span class="project-id">001 // SYSTEM_ALPHA</span>
+                            <h3 class="project-name tc-font">神經元高頻交易網絡</h3>
+                            <p class="project-desc tc-font">專為華爾街級別別別操盤手打造的演算法交易看板。採用 WebSocket 推送毫秒級報價，結合 WebGL
+                                底層優化渲染千萬級別實時 K 線，洞悉市場每一瞬的脈絡轉換。</p>
+                            <ul class="tech-pills">
+                                <li>React 18</li>
+                                <li>WebSockets</li>
+                                <li>Three.js / WebGL</li>
+                                <li>Golang</li>
+                            </ul>
+                            <a href="#" class="cyber-btn mt-4 tc-font"><span>[ 載入實體預覽 ]</span></a>
+                        </div>
+                        <div class="project-media hover-distort">
+                            <div class="media-overlay">極密等級</div>
+                            <img src="https://images.unsplash.com/photo-1639322537228-f710d846310a?auto=format&fit=crop&q=80&w=1000"
+                                alt="Trading Dashboard">
+                        </div>
+                    </div>
+
+                    <!-- Project Beta -->
+                    <div class="project-row reverse">
+                        <div class="project-info">
+                            <span class="project-id">002 // SYSTEM_BETA</span>
+                            <h3 class="project-name tc-font">幻影虛擬展間引擎</h3>
+                            <p class="project-desc tc-font">顛覆傳統電商框架。在最高配備的瀏覽器內即時計算 60FPS 的次世代光追 3D
+                                汽車配置器，完美重現頂級烤漆的物理材質與空間光影折射，帶來極致奢華的沉浸體驗。</p>
+                            <ul class="tech-pills">
+                                <li>Three.js</li>
+                                <li>React Three Fiber</li>
+                                <li>Custom GLSL</li>
+                            </ul>
+                            <a href="#" class="cyber-btn mt-4 tc-font"><span>[ 載入實體預覽 ]</span></a>
+                        </div>
+                        <div class="project-media hover-distort">
+                            <div class="media-overlay">奢華體驗</div>
+                            <img src="https://images.unsplash.com/photo-1614026480209-cd9934144671?auto=format&fit=crop&q=80&w=1000"
+                                alt="3D Showroom">
+                        </div>
+                    </div>
+
+                    <!-- Project Gamma -->
+                    <div class="project-row">
+                        <div class="project-info">
+                            <span class="project-id">003 // SYSTEM_GAMMA</span>
+                            <h3 class="project-name tc-font">量子加密金庫介面</h3>
+                            <p class="project-desc tc-font">基於零知識證明 (ZKP) 與多簽合約的 Web3 去中心化資產管理樞紐。結合極致的玻璃擬物
+                                (Glassmorphism) 設計語彙，讓最冰冷的硬核密碼學披上令人迷醉的藝術外衣。</p>
+                            <ul class="tech-pills">
+                                <li>Next.js 14</li>
+                                <li>Ethers.js / Wagmi</li>
+                                <li>Framer Motion</li>
+                                <li>Solidity</li>
+                            </ul>
+                            <a href="#" class="cyber-btn mt-4 tc-font"><span>[ 載入實體預覽 ]</span></a>
+                        </div>
+                        <div class="project-media hover-distort">
+                            <div class="media-overlay">去中心化</div>
+                            <img src="https://images.unsplash.com/photo-1620321023374-d1a68fbc720d?auto=format&fit=crop&q=80&w=1000"
+                                alt="Crypto Vault">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Infinite Marquee -->
+            <div class="marquee-container mt-8">
+                <div class="marquee tc-font">
+                    <span>創新 / 破壞 / 統治 / 演化 / 重載 // </span>
+                    <span>創新 / 破壞 / 統治 / 演化 / 重載 // </span>
+                    <span>創新 / 破壞 / 統治 / 演化 / 重載 // </span>
+                    <span>創新 / 破壞 / 統治 / 演化 / 重載 // </span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Load Global Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>

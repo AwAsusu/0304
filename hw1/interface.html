@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>通訊介面 | 建立連線</title>
+    <!-- Preload Three.js for 3D background -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=Syncopate:wght@400;700&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- CRT Scanline Overlay -->
+    <div class="scanlines"></div>
+
+    <!-- 3D WebGL Canvas Background -->
+    <canvas id="webgl-container"></canvas>
+
+    <!-- Noise Overlay for Texture -->
+    <div class="noise"></div>
+
+    <!-- Global Navigation -->
+    <nav class="elite-nav">
+        <div class="nav-brand">SYS.<span>ARCHITECT</span></div>
+        <div class="nav-menu">
+            <a href="index.html" class="hvr-sweep" data-text="01. 初始化">01. 初始化</a>
+            <a href="cores.html" class="hvr-sweep" data-text="02. 核心矩陣">02. 核心矩陣</a>
+            <a href="outputs.html" class="hvr-sweep" data-text="03. 封裝協定">03. 封裝協定</a>
+            <a href="interface.html" class="hvr-sweep pulse active" data-text="04. 通訊介面">04. 通訊介面</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="contact" class="section terminal-section page-top-padding full-height">
+            <div class="container slim">
+                <div class="terminal-window fade-in">
+                    <div class="cmd-top">
+                        <div class="dots"><span></span><span></span><span></span></div>
+                        <div class="cmd-title">root@matrix:~# 載入通訊協定</div>
+                    </div>
+                    <div class="cmd-body tc-font">
+                        <p class="cmd-text">> 正在嘗試連接至全球頂級人才調度中樞...</p>
+                        <p class="cmd-text success">> 安全通道已建立。傳輸協議：軍用級 RSA-4096 加密。</p>
+                        <p class="cmd-text alert">> 系統警告：偵測到重量級目標訪問。正在啟動尊榮接待模組。</p>
+                        <br>
+                        <div class="contact-form">
+                            <div class="input-group">
+                                <span class="en-font">const clientName = </span>
+                                <input type="text" placeholder="'Elon Musk'" class="cmd-input">
+                                <span class="en-font">;</span>
+                            </div>
+                            <div class="input-group">
+                                <span class="en-font">const allocatedBudget = </span>
+                                <input type="text" placeholder="'$10,000,000 USD'" class="cmd-input">
+                                <span class="en-font">;</span>
+                            </div>
+                            <div class="input-group">
+                                <span class="en-font">const directives = </span>
+                                <textarea placeholder="'我需要你立刻飛來矽谷，接管 X 的底層演算法架構，薪水隨你開。'"
+                                    class="cmd-input multi"></textarea>
+                                <span class="en-font">;</span>
+                            </div>
+                            <div class="action-row">
+                                <button class="execute-btn tc-font">
+                                    <span class="bracket">[</span>
+                                    執行_封包傳送
+                                    <span class="bracket">]</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-links fade-in delay-1">
+                    <a href="#" class="glitch-link" data-text="GITHUB">GITHUB</a>
+                    <a href="#" class="glitch-link" data-text="X(TWITTER)">X(TWITTER)</a>
+                    <a href="#" class="glitch-link" data-text="LINKEDIN">LINKEDIN</a>
+                </div>
+
+                <div class="copyright tc-font fade-in delay-2">
+                    <p>© 2026. SECURE TRANSMISSION. 等候系統下一步指令。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Load Global Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>

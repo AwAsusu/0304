@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>核心矩陣 | 系統核心能力展示</title>
+    <!-- Preload Three.js for 3D background -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=Syncopate:wght@400;700&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- CRT Scanline Overlay -->
+    <div class="scanlines"></div>
+
+    <!-- 3D WebGL Canvas Background -->
+    <canvas id="webgl-container"></canvas>
+
+    <!-- Noise Overlay for Texture -->
+    <div class="noise"></div>
+
+    <!-- Global Navigation -->
+    <nav class="elite-nav">
+        <div class="nav-brand">SYS.<span>ARCHITECT</span></div>
+        <div class="nav-menu">
+            <a href="index.html" class="hvr-sweep" data-text="01. 初始化">01. 初始化</a>
+            <a href="cores.html" class="hvr-sweep active" data-text="02. 核心矩陣">02. 核心矩陣</a>
+            <a href="outputs.html" class="hvr-sweep" data-text="03. 封裝協定">03. 封裝協定</a>
+            <a href="interface.html" class="hvr-sweep pulse" data-text="04. 通訊介面">04. 通訊介面</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="expertise" class="section dark-matter page-top-padding">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <h2 class="cyber-title">系統核心矩陣 <span class="blinking-cursor">_</span></h2>
+                    <p class="section-desc tc-font">掌握至最高權限的技術棧。我們不只是編寫代碼，更是透過扭曲二進制來重塑使用者的現實感知。以下為當前系統已整合之核心武器庫。</p>
+                </div>
+
+                <div class="bento-grid">
+                    <!-- Tech Stack 1 -->
+                    <div class="bento-box core-tech group tilt-card">
+                        <div class="bento-bg tech-bg-1"></div>
+                        <div class="bento-content">
+                            <div class="tech-icon">⚡</div>
+                            <h3 class="tc-font">極限效能引擎</h3>
+                            <p class="tc-font">React 18 / Next.js / Rust WebAssembly / Go
+                                Microservices。將應用程式的渲染延遲無情地壓縮至物理極限。</p>
+                            <div class="meter">
+                                <div class="fill" style="width:98%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tech Stack 2 -->
+                    <div class="bento-box core-tech group span-2 tilt-card">
+                        <div class="bento-bg tech-bg-2"></div>
+                        <div class="bento-content">
+                            <div class="tech-icon">👁️</div>
+                            <h3 class="tc-font">沉浸式實境構造</h3>
+                            <p class="tc-font">Three.js / WebGL / GSAP 原生動畫 / Shader 著色器。<br>打破 2D 視窗的禁錮，用代碼繪製讓 GPU
+                                沸騰、令視覺窒息的平行宇宙。</p>
+                            <div class="visual-wave">
+                                <span></span><span></span><span></span><span></span><span></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tech Stack 3 -->
+                    <div class="bento-box core-tech group tall tilt-card">
+                        <div class="bento-bg tech-bg-3"></div>
+                        <div class="bento-content">
+                            <div class="tech-icon">🧠</div>
+                            <h3 class="tc-font">認知運算中樞</h3>
+                            <p class="tc-font">LLM 大模型深度串接 (GPT-4 / Claude) / RAG 檢索增強生成 / 高維度向量資料庫
+                                (Pinecone)。<br><br>我們不再只是寫死邏輯，而是賦予冰冷的系統能夠自主思考與進化的神經網絡意識。</p>
+                            <div class="neural-net"></div>
+                        </div>
+                    </div>
+
+                    <!-- Tech Stack 4 -->
+                    <div class="bento-box core-tech group tilt-card">
+                        <div class="bento-bg tech-bg-4"></div>
+                        <div class="bento-content">
+                            <div class="tech-icon">🛡️</div>
+                            <h3 class="tc-font">雲端防禦基建</h3>
+                            <p class="tc-font">AWS 服務集群 / Docker 容器化部署 / Kubernetes 運籌編排。打造零停機時間、具備極端抗壓性的絕對堅固堡壘。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Load Global Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
